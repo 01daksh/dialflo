@@ -1,0 +1,10 @@
+__pycache__
+*.pyc
+.git
+.env
+.venv
+*.egg-info
+samples/
+eval/
+README.md
+.dockerignore
